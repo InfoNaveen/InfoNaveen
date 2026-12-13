@@ -1,114 +1,173 @@
-<h1 align="center">Naveen Patil</h1>
+Naveen Patil
+
+Engineering Trust in the Age of AI.
+
+Applied AI Engineer · AI Security · Founder, OASIS
+
+I build systems that make software, AI-generated output, and financial information more trustworthy.
+
+From auditing generated code and identifying security vulnerabilities to extracting intelligence from financial documents — I work at the intersection of Applied AI, Security Engineering, and Software Development.
+
+"Portfolio" (https://naveen-patil.vercel.app) · "OASIS" (https://oasis.org.in) · "LinkedIn" (https://www.linkedin.com/in/naveen-patil-builder) · "X" (https://x.com/Naveen07Patil) · "Email" (mailto:naveen.a.patil7@gmail.com)
+
+Bengaluru, India · Computer Science Undergraduate · Open to AI / Security Engineering Internships
+
+---
+
+01 / THE VISION
+
+«Intelligence can generate almost anything. Engineering determines whether it deserves to be trusted.»
+
+AI is making software development faster. But faster generation doesn't automatically mean better software, reliable decisions, or secure systems.
+
+That's the problem space I'm interested in.
+
+I build engineering solutions that sit between generation and trust:
+
+- AI Security: Evaluating generated code, identifying vulnerabilities, and strengthening AI-powered applications.
+- Financial Intelligence: Extracting, comparing, and validating information across financial documents.
+- Security Automation: Turning complex scanner output into actionable remediation workflows.
+- Applied AI: Building practical systems using LLMs, retrieval, APIs, and intelligent automation.
+
+I prefer building over theorizing, measurable results over impressive demos, and systems that solve actual problems over technology for its own sake.
+
+---
+
+02 / SELECTED ENGINEERING WORK
+
+🛡️ DevSentinel AI
+
+AI-Powered Code Security & Quality Auditing
+
+"Repository" (https://github.com/InfoNaveen/DEVSENTINEL-AI)
+
+An AI-assisted security auditing platform designed to identify vulnerabilities and quality issues in generated and conventional code before deployment.
+
+- Combines static analysis with LLM-powered assessment.
+- Integrates security tooling into an intelligent review workflow.
+- Focuses on making code auditing more accessible and actionable.
+
+Recognition: Finalist — DevHack 7.0, IIT Dharwad (Parsec).
+
+"Next.js" "TypeScript" "Python" "Supabase" "LLMs" "Security Analysis"
+
+📄 FinDoc Intelligence
+
+AI-Powered Financial Document Verification
+
+"Repository" (https://github.com/InfoNaveen/FinDoc_Intelligence)
+
+A financial intelligence system that cross-verifies invoices, purchase orders, and related documents to identify inconsistencies and potential discrepancies.
+
+- Extracts structured information from financial documents.
+- Compares records across multiple documents.
+- Highlights mismatches to support faster verification.
+
+Recognition: Finalist — HyperBots HyperAPI Hackathon 2026.
+
+"Python" "FastAPI" "AWS Bedrock" "Streamlit" "Document Intelligence"
+
+🔐 Startup Surakshate
+
+Automated Security Assessment & Remediation
+
+"Repository" (https://github.com/InfoNaveen/Startup-Surakshate)
+
+A security-focused platform that transforms raw vulnerability scan results into prioritized, understandable remediation recommendations.
+
+- Simplifies complex security findings.
+- Organizes vulnerabilities into actionable remediation workflows.
+- Makes security assessment more approachable for startups.
+
+Recognition: Top 7 — Mirai School of Technology Ideathon.
+
+"FastAPI" "Docker" "LLMs" "OWASP" "Cybersecurity"
+
+---
+
+More experiments, products & achievements
+
+Project| Focus| Recognition
+"FinSaathi" (https://finsaathi-three.vercel.app)| Financial document intelligence| Top 10 — Vibe-a-thon 2026
+"Mentora" (https://github.com/InfoNaveen/Mentora_AWS_ImpactX)| AI-powered education analytics| Finalist — AWS ImpactX, IIT Bombay
+
+Other milestones
+
+- SynthVerse — Top 10
+- CodeSprint 4.0 — Top 40 among 500+
+- IDEATHON 7.0 — Top 10 among 100+
+- GirlScript Summer of Code — Contributor
+- Google BuildWithIndia — Participant
+- Cybersecurity Internship — Best Performer
+
+---
+
+03 / BUILDING OASIS
+
+Founder — OASIS
+
+" oasis.org.in " (https://oasis.org.in)
+
+A student-led technology studio focused on building digital products and delivering practical technology solutions.
+
+What we've shipped:
+
+- 3+ websites delivered across real estate, hospitality, and education.
+- 5+ web application security reviews, identifying vulnerabilities and recommending improvements.
+- End-to-end delivery spanning requirements, development, deployment, SEO, accessibility, performance, and maintenance.
+
+I believe engineering isn't complete when the code works. It is complete when the solution works for the people using it.
+
+---
+
+04 / ENGINEERING TOOLKIT
+
+Languages
+"Java" "Python" "TypeScript" "JavaScript" "C" "C++"
+
+Backend & Infrastructure
+"FastAPI" "Node.js" "PostgreSQL" "Supabase" "MongoDB" "Docker"
+
+Frontend
+"Next.js" "React" "Tailwind CSS"
+
+Applied AI
+"LLMs" "Gemini" "OpenAI" "AWS Bedrock" "RAG" "OpenCV" "scikit-learn"
+
+Security
+"OWASP" "Burp Suite" "Nmap" "Wireshark" "Static Analysis" "Web & API Security"
+
+Developer Tools
+"Git" "Linux" "WSL" "Postman" "VS Code" "Cursor"
+
+---
+
+05 / CURRENTLY IN THE LAB
+
+- Deepening my foundations in Java, Python, and backend engineering.
+- Exploring AI agent security, LLM evaluation, and secure AI architectures.
+- Contributing to open-source projects and preparing for GSoC.
+- Practising DSA and competitive programming.
+- Experimenting with developer tools and AI-powered products.
+
+Long-term direction: Building reliable, secure, and useful intelligent systems.
+
+---
+
+06 / CONNECT
+
+I'm interested in collaborating with people building in:
+
+"Applied AI" · "AI Security" · "Developer Tools" · "Open Source" · "Cybersecurity"
+
+Whether it's an interesting engineering problem, an open-source collaboration, or an opportunity to build something meaningful — let's connect.
+
+If it can be generated, it can be wrong. Let's build the systems that make it trustworthy.
+
+"Portfolio" (https://naveen-patil.vercel.app) · "LinkedIn" (https://www.linkedin.com/in/naveen-patil-builder) · "Email" (mailto:naveen.a.patil7@gmail.com)
+
+---
 
 <p align="center">
-  <b>I build AI systems that audit things.</b><br/>
-  Generated code · Financial documents · Vulnerability reports
-</p>
-
-<p align="center">
-  <a href="https://naveen-patil.vercel.app">Portfolio</a> ·
-  <a href="https://oasis.org.in">OASIS</a> ·
-  <a href="https://www.linkedin.com/in/naveen-patil-builder">LinkedIn</a> ·
-  <a href="https://x.com/Naveen07Patil">X</a> ·
-  <a href="mailto:naveen.a.patil7@gmail.com">Email</a>
-</p>
-
-<p align="center">
-  CS undergraduate, Bengaluru · Open to internships and security / AI engineering roles
-</p>
-
----
-
-## The thesis
-
-> Generating is cheap now. Trusting is not.
-
-Models, vendors and rushed teams produce output faster than people can verify it. I build the layer in between: systems that check that output **before** someone has to bet on it.
-
-- Code gets audited before it ships.
-- Invoices get cross-checked before they get paid.
-- Raw scanner findings become a short, ordered fix list.
-
-I learn by building, breaking, fixing and shipping, in that order.
-
----
-
-## Featured work
-
-### 🛡️ [DevSentinel AI](https://github.com/InfoNaveen/DEVSENTINEL-AI) · Finalist, DevHack 7.0 (IIT Dharwad)
-Audits AI-generated code for security and quality issues before deployment.
-**Stack:** Next.js, TypeScript, Supabase, Gemini, Snyk
-
-### 📄 [FinDoc Intelligence](https://github.com/InfoNaveen/FinDoc_Intelligence) · Finalist, HyperBots HyperAPI Hackathon 2026
-Cross-checks invoices, purchase orders and financial documents against each other to surface mismatches.
-**Stack:** Python, FastAPI, AWS Bedrock, Streamlit
-
-### 🔐 [Startup Surakshate](https://github.com/InfoNaveen/Startup-Surakshate) · Top 7, Mirai School of Technology Ideathon
-Turns raw security scan output into a ranked, plain-language remediation plan.
-**Stack:** FastAPI, Docker, LLMs, OWASP
-
-<details>
-<summary><b>More projects and results</b></summary>
-<br/>
-
-| Project | What it does | Result |
-|---|---|---|
-| [FinSaathi](https://finsaathi-three.vercel.app) | Flags financial-document risks a user would miss (Next.js, TypeScript, Gemini) | Top 10, Vibe-a-thon 2026 |
-| [Mentora](https://github.com/InfoNaveen/Mentora_AWS_ImpactX) | Analyses teaching sessions with speech, vision and retrieval (Whisper, OpenCV, RAG) | Finalist, AWS ImpactX, IIT Bombay |
-
-Also: SynthVerse (Top 10) · CodeSprint 4.0 (Top 40 of 500+) · IDEATHON 7.0 (Top 10 of 100+) · GSSoC contributor · Google BuildWithIndia participant · Cybersecurity internship (best performer)
-
-</details>
-
----
-
-## OASIS: client work
-
-**Founder, [OASIS](https://oasis.org.in)** · student technology studio, since January 2026
-
-- **Security reviews for 5+ client web applications:** found vulnerabilities, recommended fixes, and helped put secure coding practices in place.
-- **3+ client websites shipped** across real estate, hospitality and education, built around lead generation and each client's actual requirements.
-- **Full lifecycle:** requirements, planning, deployment, SEO, accessibility, performance and ongoing maintenance.
-
----
-
-## How I work
-
-`build → break → fix → ship`
-
-I put real things in front of real users early, then attack them myself, because someone else will if I don't.
-
----
-
-## Stack
-
-**Strongest**
-`Java` · `Python` · `TypeScript` · `Next.js` · `FastAPI` · `PostgreSQL` · `Supabase` · `Docker`
-
-**Working knowledge**
-`React` · `Node.js` · `Tailwind CSS` · `MongoDB` · `SQL` · `C / C++`
-
-**AI**
-`Gemini` · `OpenAI` · `AWS Bedrock` · `RAG` · `OpenCV` · `scikit-learn`
-
-**Security**
-`OWASP` · `Burp Suite` · `Nmap` · `Wireshark` · web and API security
-
-**Tools**
-`Linux / WSL` · `Git` · `Postman` · `VS Code` · `Cursor`
-
----
-
-## Right now
-
-- 📚 Deepening: Java, FastAPI, and AI / LLM security
-- 🤝 Contributing to open source
-- 🧩 Practising DSA and competitive programming
-- 🚀 Building products and testing startup ideas
-
----
-
-<p align="center">
-  <b>If it can be generated, it can be wrong. I build the part that checks.</b><br/>
-  <a href="mailto:naveen.a.patil7@gmail.com">Let's talk →</a>
+  <sub>Built with curiosity. Engineered with intent.</sub>
 </p>
